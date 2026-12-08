@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Angaya</title>
+  <meta name="description" content="David Angaya — Open-source systems, local-first AI, and independent engineering projects." />
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #000080;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      margin: 24px 20px 36px 20px;
+      line-height: 1.45;
+    }
+
+    a:link {
+      color: #000080;
+      text-decoration: underline;
+    }
+
+    a:visited {
+      color: #551a8b;
+    }
+
+    a:hover,
+    a:active {
+      color: #ff0000;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .masthead {
+      text-align: center;
+      padding: 6px 0 14px 0;
+    }
+
+    .masthead h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      font-variant: small-caps;
+    }
+
+    .masthead h1 .cap {
+      font-size: 35px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #999999;
+      margin: 12px 0 18px 0;
+    }
+
+    .columns {
+      display: table;
+      width: 100%;
+      table-layout: fixed;
+    }
+
+    .col {
+      display: table-cell;
+      width: 50%;
+      vertical-align: top;
+      padding-right: 22px;
+    }
+
+    .col:last-child {
+      padding-right: 0;
+      padding-left: 14px;
+    }
+
+    ul.dir-list {
+      margin: 4px 0 10px 0;
+      padding-left: 22px;
+    }
+
+    ul.dir-list li {
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+
+    .meta {
+      display: block;
+      font-size: 11px;
+      color: #000080;
+      margin-top: 2px;
+      text-decoration: none;
+    }
+
+    .section-note {
+      font-size: 12px;
+      font-weight: bold;
+      margin: 6px 0 10px 4px;
+      letter-spacing: 0.02em;
+    }
+
+    .banner {
+      text-align: center;
+      padding: 6px 12px;
+      font-size: 11px;
+    }
+
+    .banner-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      margin: 2px 0 4px 0;
+    }
+
+    .footer-note {
+      font-size: 13px;
+      margin: 12px 0;
+    }
+
+    .legal-row {
+      font-size: 13px;
+      margin-top: 14px;
+    }
+
+    .copyright {
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 720px) {
+      .columns,
+      .col {
+        display: block;
+        width: 100%;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER: Just DAVID ANGAYA -->
+    <div class="masthead">
+      <h1><span class="cap">D</span>AVID <span class="cap">A</span>NGAYA</h1>
+    </div>
+
+    <hr />
+
+    <!-- TWO-COLUMN CLASSIC DIRECTORY -->
+    <div class="columns">
+      <!-- LEFT COLUMN: LETTERS, MANIFESTO, ARCHIVED PAPERS & PROJECTS -->
+      <div class="col">
+        <ul class="dir-list">
+          <li>
+            <a href="message.html">A Message from David Angaya</a>
+            <span class="meta">Updated December 2026</span>
+          </li>
+
+          <li>
+            <a href="manifesto.html">Manifesto: Open-Source, Decentralised Technology &amp; Cognitive Augmentation</a>
+            <span class="meta">Principles for sovereign software and human-first AI</span>
+          </li>
+
+          <!-- =================================================================
+               ARCHIVED RESEARCH PAPERS
+               HOW TO ADD A NEW PAPER NEXT YEAR:
+               1) Drop your PDF inside this folder (or copy its Zenodo/arXiv URL).
+               2) Duplicate one <li>...</li> block right here and update the title,
+                  link, and date line below. Save and push!
+               ================================================================= -->
+          <li>
+            <a href="EngelBERT_Vision_Paper.pdf" download="EngelBERT_Vision_Paper.pdf">Archived: EngelBERT — Completing Engelbart&rsquo;s Revolution: A Sovereign OS for Augmented Thought (PDF)</a>
+            <span class="meta">
+              Published 2025 &middot;
+              <a href="https://zenodo.org/records/16020727" target="_blank" rel="noopener noreferrer">Zenodo Record (16020727)</a>
+            </span>
+          </li>
+
+          <!-- =================================================================
+               PROJECTS (OPEN SOURCE & COMMERCIAL)
+               HOW TO ADD A NEW PROJECT:
+               Duplicate one <li>...</li> block below and change href & text.
+               ================================================================= -->
+          <li>
+            <a href="https://engel-bert.vercel.app/" target="_blank" rel="noopener noreferrer">EngelBERT / Wise — Sovereign Local-First Desktop AI</a>
+            <span class="meta">
+              Open Source &middot; Desktop Application &amp; Web Companion &middot;
+              <a href="https://github.com/daveAnalyst/EngelBERT" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+            </span>
+          </li>
+
+          <li>
+            <!-- NOTE: When deploying this static folder separately from LocalCare HMS,
+                 change href="../" to your live LocalCare HMS Vercel URL (e.g. https://localcare-hms-web.vercel.app/). -->
+            <a href="https://localcare-hms-web.vercel.app/" target="_blank" rel="noopener noreferrer">LocalCare HMS — Offline-First Modular Hospital &amp; Clinic System</a>
+            <span class="meta">
+              Apache 2.0 Core + Paid Facility Setup &amp; SLA &middot;
+              <a href="https://localcare-hms-web.vercel.app/exports/LocalCare_HMS_Pitch_Brochure.pdf" download="LocalCare_HMS_Pitch_Brochure.pdf">Pitch Brochure (PDF)</a>
+            </span>
+          </li>
+
+          <li>
+            <a href="https://kuragala.onrender.com/" target="_blank" rel="noopener noreferrer">KuraGala — Event &amp; Awards Voting Platform</a>
+            <span class="meta">Live Production App &middot; M-Pesa STK Push Settlement</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- RIGHT COLUMN: BENCHMARKS, CODE, CREDENTIALS & LEGAL -->
+      <div class="col">
+        <ul class="dir-list">
+          <li>
+            <a href="https://github.com/daveAnalyst" target="_blank" rel="noopener noreferrer">RepoRoast — 3-Agent LangGraph Codebase Evaluator</a>
+            <span class="meta">GenAI Genesis 2026 &middot; Open Source</span>
+          </li>
+
+          <li>
+            <a href="https://www.kaggle.com/benchmarks" target="_blank" rel="noopener noreferrer">EMB-100 — Knowledge Boundary Calibration Benchmark</a>
+            <span class="meta">Google DeepMind &times; Kaggle AGI Hackathon &middot; April 2026</span>
+          </li>
+
+          <li>
+            <a href="https://github.com/daveAnalyst" target="_blank" rel="noopener noreferrer">SwiftCareAI — Clinical Triage Decision Pipeline</a>
+            <span class="meta">Top-5 Global Finish &middot; Google GenAI Hackathon</span>
+          </li>
+
+          <li>
+            <a href="https://github.com/daveAnalyst" target="_blank" rel="noopener noreferrer">Links to Open-Source Repositories (GitHub)</a>
+            <span class="meta">github.com/daveAnalyst</span>
+          </li>
+
+          <li>
+            <a href="https://www.linkedin.com/in/daveangaya3" target="_blank" rel="noopener noreferrer">Professional Profile &amp; Contact (LinkedIn)</a>
+            <span class="meta">linkedin.com/in/daveangaya3</span>
+          </li>
+
+          <li>
+            <a href="mailto:davidomungala3@gmail.com">Direct Correspondence (Email)</a>
+            <span class="meta">davidomungala3@gmail.com</span>
+          </li>
+
+          <li>
+            <a href="legal.html">Legal Information &amp; Open-Source Licensing</a>
+            <span class="meta">Apache 2.0 Core terms and site disclaimer</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- CENTERED FEATURED SYSTEM CALLOUT -->
+    <div class="banner">
+      <div class="banner-title">LOCALCARE HMS</div>
+      <div>
+        OFFLINE-FIRST CLINICAL, PHARMACY, STORE &amp; WARD MANAGEMENT SYSTEM &middot; APACHE 2.0 CORE<br />
+        <a href="../">VISIT PRODUCT PAGE</a> OR
+        <a href="../exports/LocalCare_HMS_Pitch_Brochure.pdf" download="LocalCare_HMS_Pitch_Brochure.pdf">DOWNLOAD FIELD BROCHURE (PDF)</a>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- CLASSIC FOOTER -->
+    <p class="footer-note">
+      If you have any comments about this WEB page, or wish to discuss open-source systems, research papers, or software deployments, you can write to
+      <a href="mailto:davidomungala3@gmail.com">davidomungala3@gmail.com</a>.
+    </p>
+
+    <p class="legal-row">
+      <a href="legal.html">Legal Disclaimer</a>
+    </p>
+
+    <p class="copyright">
+      Copyright &copy; 2025&ndash;2026 <strong>David Angaya</strong>
+    </p>
+  </div>
+</body>
+</html>
